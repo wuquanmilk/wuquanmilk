@@ -7,7 +7,7 @@
 
 | 微信 | 支付宝 |
 |:---:|:---:|
-| <img src="./assets/63_1798572259.jpeg" width="170" /> | <img src="./assets/alipay.png" width="170" /> |
+| <img src="./assets/63_1798572259.jpeg" width="170" /> | <img src="./assets/64_1798572260.jpeg" width="170" /> |
 
 > 请备注一下项目名，方便我记住是谁在支持，谢谢。
 
